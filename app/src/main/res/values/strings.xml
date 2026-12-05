@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Chanakya</string>
+    <string name="welcome_subtitle">Offline Exam Preparation &amp; MCQ Mastery</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_exams">Exams</string>
+    <string name="nav_practice">Practice</string>
+    <string name="nav_performance">Performance</string>
+    <string name="section_top_courses">Top Study Courses</string>
+    <string name="section_quick_actions">Quick Actions</string>
+    <string name="section_exam_categories">Exam Categories</string>
+    <string name="section_latest_sessions">Latest Practice Sessions</string>
+    <string name="action_explore">Explore Exams</string>
+    <string name="action_practice">Quick Practice</string>
+    <string name="action_performance">My Performance</string>
+    <string name="action_continue">Continue Practice</string>
+    <string name="mode_smart">Smart Practice</string>
+    <string name="mode_mock">Mock Test</string>
+    <string name="mode_random">Random Practice</string>
+    <string name="mode_revision">Revision Practice</string>
+    <string name="btn_previous">Previous</string>
+    <string name="btn_next">Next Question</string>
+    <string name="btn_submit">Submit Practice</string>
+    <string name="btn_restart">Restart</string>
+    <string name="btn_retry">Retry Session</string>
+    <string name="btn_review">Review Answers</string>
+    <string name="btn_home">Back to Home</string>
+    <string name="btn_share">Share Result</string>
+    <string name="settings_title">Settings &amp; Preferences</string>
+    <string name="settings_dark_theme">Dark Educational Theme (Active)</string>
+    <string name="settings_haptic">Haptic Feedback on Answer</string>
+    <string name="settings_sound">Sound Effects on Answer</string>
+    <string name="settings_reset_history">Reset Local Practice History</string>
+    <string name="settings_app_info">100% Free &amp; Offline Exam Preparation Platform</string>
+    <string name="settings_version">Version 1.0.0 (Offline Edition)</string>
+    <string name="creator_credit">Created &amp; Developed by Arpan Fouzdar</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Light theme colors when Dark Theme is turned OFF in Settings -->
+    <color name="bg_primary">#F3F5FA</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_card_secondary">#E8ECF5</color>
+    <color name="border_subtle">#D0D7E6</color>
+    <color name="accent_blue">#2563EB</color>
+    <color name="accent_blue_dim">#222563EB</color>
+    <color name="correct_green">#16A34A</color>
+    <color name="correct_green_dim">#2216A34A</color>
+    <color name="incorrect_red">#DC2626</color>
+    <color name="incorrect_red_dim">#22DC2626</color>
+    <color name="warning_orange">#D97706</color>
+    <color name="warning_orange_dim">#22D97706</color>
+    <color name="text_primary">#111827</color>
+    <color name="text_secondary">#4B5563</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

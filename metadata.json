@@ -1,0 +1,6 @@
+{
+  "name": "Chanakya",
+  "description": "Lightweight offline exam preparation and MCQ practice application for Madhyamik, HS, JEE, WBJEE, NEET, and BITSAT.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
