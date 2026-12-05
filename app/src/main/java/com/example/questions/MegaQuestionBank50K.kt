@@ -19,10 +19,10 @@ import kotlin.random.Random
  */
 object MegaQuestionBank50K {
 
-    const val TOTAL_NEW_QUESTIONS = 50_000
+    const val TOTAL_NEW_QUESTIONS = 100_000
     const val START_QUESTION_ID = 100_001
     const val END_QUESTION_ID = START_QUESTION_ID + TOTAL_NEW_QUESTIONS - 1
-    private const val NEW_SETS_PER_CHAPTER = 8
+    private const val NEW_SETS_PER_CHAPTER = 10
 
     data class SessionDescriptor(
         val sessionId: String,
@@ -253,14 +253,17 @@ object MegaQuestionBank50K {
 
         val subId = desc.subjectId.lowercase()
         val draft = when {
-            subId.contains("phys") -> buildPhysicsQuestion(qNumber, subtopic, desc.chapterName, variant)
+            subId.contains("phys") || subId.contains("cuet_domain_science") ->
+                buildPhysicsQuestion(qNumber, subtopic, desc.chapterName, variant)
             subId.contains("chem") -> buildChemistryQuestion(qNumber, subtopic, desc.chapterName, variant)
-            subId.contains("math") || subId.contains("quant") || subId.contains("pcm") ->
+            subId.contains("math") || subId.contains("quant") || subId.contains("pcm") ||
+                subId.contains("cat_qa") || subId.contains("bank_quant") || subId.contains("csat") ->
                 buildMathQuestion(qNumber, subtopic, desc.chapterName, variant)
             subId.contains("bio") || subId.contains("life") || subId.contains("bot") || subId.contains("zoo") ->
                 buildBiologyQuestion(qNumber, subtopic, desc.chapterName, variant)
             subId.contains("ben") -> buildBengaliQuestion(qNumber, subtopic, desc.chapterName, variant)
-            subId.contains("eng") -> buildEnglishQuestion(qNumber, subtopic, desc.chapterName, variant)
+            subId.contains("eng") || subId.contains("varc") || subId.contains("general_lang") ->
+                buildEnglishQuestion(qNumber, subtopic, desc.chapterName, variant)
             subId.contains("hist") -> buildHistoryQuestion(qNumber, subtopic, desc.chapterName, variant)
             subId.contains("geo") -> buildGeographyQuestion(qNumber, subtopic, desc.chapterName, variant)
             subId.contains("cs") || subId.contains("aptitude") ->
@@ -1163,6 +1166,26 @@ object MegaQuestionBank50K {
                 "In Double-Entry Bookkeeping and Accountancy, what is the fundamental Accounting Equation that always remains balanced?",
                 listOf("Assets = Liabilities + Capital", "Assets = Liabilities - Revenue", "Capital = Assets + Liabilities", "Liabilities = Assets + Expenses"),
                 "Every financial transaction satisfies the fundamental balance sheet equation: Assets = Liabilities + Owner's Equity (Capital)."
+            ),
+            Triple(
+                "Under the Indian Constitution, which Constitutional Amendment added the words 'Socialist', 'Secular', and 'Integrity' to the Preamble?",
+                listOf("42nd Constitutional Amendment Act, 1976", "44th Constitutional Amendment Act, 1978", "52nd Constitutional Amendment Act, 1985", "73rd Constitutional Amendment Act, 1992"),
+                "The 42nd Amendment Act of 1976 added the words 'Socialist', 'Secular', and 'Integrity' to the Preamble of the Indian Constitution."
+            ),
+            Triple(
+                "In Indian Banking and Monetary Policy, what is the rate at which the Reserve Bank of India lends short-term funds to scheduled commercial banks against government securities?",
+                listOf("Repo Rate", "Reverse Repo Rate", "Cash Reserve Ratio", "Statutory Liquidity Ratio"),
+                "The Repo (Repurchase Option) Rate is the policy rate at which the RBI lends short-term liquidity to commercial banks against approved government securities."
+            ),
+            Triple(
+                "Which highest wartime gallantry award of the Indian Armed Forces is awarded for the most conspicuous bravery or self-sacrifice in the presence of the enemy?",
+                listOf("Param Vir Chakra", "Ashoka Chakra", "Maha Vir Chakra", "Kirti Chakra"),
+                "The Param Vir Chakra (PVC) is India's highest military decoration awarded for valor in the face of the enemy during wartime."
+            ),
+            Triple(
+                "Which Article of the Indian Constitution empowers the President of India to promulgate Ordinances during the recess of Parliament?",
+                listOf("Article 123", "Article 213", "Article 110", "Article 356"),
+                "Article 123 empowers the President to promulgate Ordinances when either or both Houses of Parliament are not in session, whereas Article 213 gives similar power to the Governor of a State."
             )
         )
         val item = bank[v % bank.size]

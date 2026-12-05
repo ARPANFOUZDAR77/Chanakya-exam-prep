@@ -128,7 +128,7 @@ object QuestionRepository {
             ),
             subjects = AllExamsRepository.otherExamsSubjects + ExpandedExamSubjects.otherExamsExtraSubjects
         )
-    )
+    ) + AdditionalExamCategories.categories
 
     // Encrypted in-memory vault holding Enigma-shielded handcrafted question payloads
     private val encryptedQuestionTextVault = mutableMapOf<Int, ByteArray>()

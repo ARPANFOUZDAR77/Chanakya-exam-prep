@@ -9,16 +9,16 @@ class ExampleUnitTest {
     @Test
     fun verify50KQuestionsAndNonPatternedRandomOptions() {
         val exams = QuestionRepository.examCategories
-        assertEquals(8, exams.size)
+        assertEquals(16, exams.size)
 
         val totalQuestions = QuestionRepository.getTotalQuestionsCount()
         assertTrue(
-            "Expected at least 50,300 total questions, found $totalQuestions",
-            totalQuestions >= 50_300
+            "Expected at least 100,300 total questions, found $totalQuestions",
+            totalQuestions >= 100_300
         )
 
         val totalChapters = exams.sumOf { ex -> ex.subjects.sumOf { it.chapters.size } }
-        val expectedMinPerChapter = 50_000 / totalChapters
+        val expectedMinPerChapter = 100_000 / totalChapters
 
         val optionCounts = IntArray(4)
         var totalInspected = 0
